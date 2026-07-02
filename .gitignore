@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Original full-size shoe renders — only the -removebg-preview versions are used
+public/shoe-apex.png
+public/shoe-drift.png
+public/shoe-form.png
+public/shoe-strike.png
+
+# Design reference images, not served to the browser
+data/
